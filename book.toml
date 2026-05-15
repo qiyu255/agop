@@ -1,0 +1,7 @@
+[book]
+title = "agop"
+authors = ["柴树杉", "曹春晖"]
+language = "zh-hans"
+
+[build]
+build-dir = "docs"
